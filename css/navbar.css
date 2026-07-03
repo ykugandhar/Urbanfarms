@@ -1,0 +1,393 @@
+.farm-fresh{
+    background-color: rgb(42, 166, 42);
+    height: 50px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    letter-spacing: 3px;
+    color: white;
+    margin-bottom: 2px;
+}
+
+.typing-text{
+    display: inline-block;
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 2px solid white;
+    width: 0;
+    animation: typing 5s steps(24) infinite alternate,
+               blink 0.8s infinite;
+}
+
+@keyframes typing{
+    from{
+        width: 0;
+    }
+    to{
+        width: 28ch;
+    }
+}
+
+@keyframes blink{
+    50%{
+        border-color: transparent;
+    }
+}
+
+.header_container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(17, 87, 17);
+    height: 90px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 0 20px;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+.letter {
+    color: aliceblue;
+    font-size: 35px;
+}
+
+.nav-container {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-elements {
+    color: cornsilk;
+    text-decoration: none;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.nav-elements:hover{
+    color: rgb(95, 184, 95);
+}
+
+.nav-but {
+    padding: 13px 30px;
+    border-radius: 10px;
+    font-size: 15px;
+    background-color: rgb(53, 236, 53);
+    border: none;
+    color: aliceblue;
+    cursor: pointer;
+}
+
+.nav-but:hover{
+    background-color: rgb(50, 145, 50);
+}
+
+/* Hamburger Menu */
+
+.menu-icon {
+    display: none;
+    font-size: 32px;
+    color: white;
+    cursor: pointer;
+}
+
+/* Footer */
+
+.footers{
+    background-color: rgb(46, 96, 46);
+    height: auto;
+    padding-top: 50px;
+}
+
+.footer-urban{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 20px;
+}
+
+.first-div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-right: 150px;
+}
+
+.first-head{
+    font-size: 50px;
+    color:rgb(249, 249, 248);
+    margin-bottom:30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.first-para{
+    font-size: 23px;
+    color:rgb(176, 189, 180);
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 60px;
+}
+
+.second-div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-right: 200px;
+}
+
+.second-head{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 35px;
+    color:white;
+}
+
+.second-a{
+    font-size:20px;
+    text-decoration: none;
+    color:rgb(176, 189, 180);
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.second-a:hover{
+    color:white;
+}
+
+.second-d{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.third-div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-right: 100px;
+}
+
+.fourth-div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    flex-wrap: wrap;
+    gap:0;
+    margin-top: 70px;
+    margin-right: 50px;
+}
+
+.fourth-para{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    color:rgb(176, 189, 180);
+    margin-bottom: 5px;
+}
+
+.fourth-a{
+    font-size: 25px;
+    border: none;
+    padding: 10px;
+    border-radius: 50px;
+    background-color: rgb(126, 134, 132);
+    text-decoration: none;
+}
+
+.space{
+    margin-top: 25px;
+}
+
+.foot-para{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    font-size: 23px;
+    margin-top: 60px;
+    border-top: 1px solid rgb(143, 142, 142);
+    color:rgb(141, 139, 137);
+    text-align: center;
+    padding: 20px;
+}
+
+/* =========================
+   TABLET VIEW
+========================= */
+
+@media (max-width: 996px) {
+
+    .menu-icon {
+        display: block;
+    }
+
+    .nav-container {
+        display: none;
+        position: absolute;
+        top: 90px;
+        left: 0;
+        width: 100%;
+        background-color: rgb(17, 87, 17);
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 0;
+        gap: 15px;
+    }
+
+    .nav-container.active {
+        display: flex;
+    }
+
+    .nav-but {
+        display: none;
+    }
+
+    .letter {
+        font-size: 28px;
+    }
+
+    .first-div,
+    .second-div,
+    .third-div,
+    .fourth-div{
+        width: 45%;
+        margin: 0;
+        padding: 0;
+    }
+
+    .footer-urban{
+        justify-content: space-around;
+    }
+
+    .first-head{
+        font-size: 40px;
+    }
+
+    .first-para{
+        font-size: 18px;
+    }
+
+    .second-head{
+        font-size: 28px;
+    }
+
+    .second-a,
+    .fourth-para{
+        font-size: 18px;
+    }
+}
+
+/* =========================
+   MOBILE VIEW
+========================= */
+
+@media (max-width: 768px){
+
+    .farm-fresh{
+        font-size: 14px;
+        letter-spacing: 1px;
+        text-align: center;
+        padding: 0 10px;
+    }
+
+    .typing-text{
+        width: 24ch;
+    }
+
+    .header_container{
+        padding: 0 15px;
+    }
+
+    .letter{
+        font-size: 24px;
+    }
+
+    .footer-urban{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+    }
+
+    .first-div,
+    .second-div,
+    .third-div,
+    .fourth-div{
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    .fourth-div{
+        margin-top: 0;
+    }
+
+    .first-head{
+        font-size: 34px;
+    }
+
+    .first-para{
+        font-size: 16px;
+        margin-bottom: 20px;
+    }
+
+    .second-head{
+        font-size: 24px;
+    }
+
+    .second-a{
+        font-size: 16px;
+    }
+
+    .fourth-para{
+        font-size: 16px;
+    }
+
+    .fourth-a{
+        font-size: 20px;
+        padding: 8px;
+    }
+
+    .foot-para{
+        font-size: 14px;
+        margin-top: 30px;
+    }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 480px){
+
+    .farm-fresh{
+        font-size: 12px;
+    }
+
+    .letter{
+        font-size: 22px;
+    }
+
+    .first-head{
+        font-size: 28px;
+    }
+
+    .second-head{
+        font-size: 22px;
+    }
+
+    .first-para,
+    .second-a,
+    .fourth-para{
+        font-size: 15px;
+    }
+
+    .foot-para{
+        font-size: 13px;
+    }
+}

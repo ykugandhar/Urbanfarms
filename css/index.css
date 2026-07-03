@@ -1,0 +1,412 @@
+.sel-container{
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap:50px;
+    padding:40px 8%;
+    background-color:rgb(240, 240, 236);
+    min-height: 90vh;
+    height: auto;;
+    
+    
+}
+
+.sel-img{
+    margin-bottom: 80px;
+    margin-top: 50px;
+    margin-bottom: 35px;
+    animation: float 3s ease-in-out infinite alternate ;
+    width:100%;
+    max-width:650px;
+    height: auto;
+    padding-left: 0;
+    
+
+}
+
+
+
+@keyframes float {
+    0%{
+        transform:translateY(0) ;
+    }
+    50%{
+        transform: translateY(-30px);
+    }
+    100%{
+        transform: translateY(0);
+    }
+    
+}
+
+.head-text{
+    font-size: 75px;
+    color: rgb(5, 94, 5);
+    margin-bottom: 35px;
+    margin-top: 90px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+
+    
+}
+
+.head-para{
+    
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:clamp(16px,2vw,20px);
+    line-height:1.7;
+    
+}
+
+.start-but{
+    padding: 15px 20px;
+    border-radius: 15px;
+    border: none;
+    background-color: rgb(28, 174, 28);
+    color: white;
+    font-size: 20px;
+    margin-right: 20px;
+    
+}
+
+.learn-but{
+    padding: 15px 20px;
+    border-radius: 15px;
+    border-color: rgb(36, 161, 36);
+    color:rgb(41, 158, 41);
+    font-size: 20px;
+}
+
+
+.sel-top{
+    flex: 1 1 500px;
+    max-width: 600px;
+}
+.hero-image{
+    flex:1 1 450px;
+    display:flex;
+    justify-content:center;
+}
+
+.button-group{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+
+
+
+
+.sec-card{
+    min-height: 70vh;
+    height: auto;
+}
+
+.bg-card{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap:30px;
+    text-align: center;
+}
+
+.card{
+    width: 350px;
+    height:300px;
+    border:none;
+    border-radius: 20px;
+    background-color: rgb(238, 238, 236);
+    border-left: 5px solid green;
+    
+}
+
+.card-text{
+    font-size: 25px;
+    margin-left: 40px;
+    margin-top: 15px;
+    color: rgb(22, 93, 22);
+    
+}
+
+.card-para{
+    font-size: 18px;
+    color: rgb(103, 101, 101);
+    
+}
+
+.sel-font{
+    display: flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    flex-wrap: wrap;
+    gap:0px;
+    margin-top: 90px;
+    text-align: center;
+    margin-bottom: 50px;
+
+}
+
+.head-font{
+    font-size: 50px;
+    font-family: 'Times New Roman', Times, serif;
+    margin-top: 5px;
+    color:rgb(26, 95, 26);
+    margin-bottom: 10px;
+}
+
+.head-para{
+    font-size: 30px;
+    color: rgb(144, 144, 141);
+}
+
+
+
+
+.farm{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-wrap: wrap;
+    gap:0;
+    margin-top: 75px;
+}
+
+.farm-head{
+    font-size: 60px;
+    font-family: 'Times New Roman', Times, serif;
+    color:rgb(13, 96, 13);
+    margin-bottom: 5px;
+
+}
+
+.farm-para{
+    font-size:30px;
+    color:rgb(144, 144, 141)
+}
+
+.farm-container{
+    display: flex;
+    flex-direction: column;
+    background-color:rgb(240, 240, 236);
+    min-height: 120vh;
+    height: auto;
+}
+
+.div-container{
+    display: flex;
+    flex-direction: row;
+    justify-content:center;
+    align-items:center;
+    text-align: center;
+    flex-wrap: wrap;
+    gap:15px;
+    margin-top: 50px;
+
+}
+
+.sel-card{
+    border: none;
+    border-left:5px solid green;
+    width: 300px;
+    height: 300px;
+    border-radius: 15px;
+    background-color:white ;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.leaf{
+    font-size: 65px;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+.leaf-head{
+    font-size: 25px;
+    
+}
+
+.leaf-para{
+    font-size: 20px;
+    color: rgb(86, 85, 84);
+}
+
+.bg-img{
+    background-image:url("https://agricultureguruji.com/wp-content/uploads/2021/05/best-vegetable-grow-in-greenhouse-2048x1322.jpeg") ;
+    min-height: 100vh;
+    height: auto;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+}
+
+.flex-card{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-top: 100px;
+    
+}
+
+.Urban-card{
+    border: 2px solid black;
+    width: 350px;
+    height: 200px;
+    border: none;
+    border-radius: 20px;
+    text-align: center;
+    background:rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+
+}
+
+.grow-text{
+    text-align: center;
+    padding-top: 100px;
+}
+.grow-head{
+    font-size: 75px;
+    color: rgb(250, 248, 248);
+    margin-bottom:10px ;
+}
+.grow-para{
+    font-size: 30px;
+    color: rgb(251, 251, 251);
+
+}
+
+.urban-head{
+    font-size: 60px;
+    color: rgb(26, 114, 85);
+    
+    margin-bottom: 10px;
+}
+
+.urban-para{
+    font-size: 25px;
+
+}
+
+.image-container{
+    display: flex;
+    flex-direction: column;
+    background-color:rgb(240, 240, 236);
+    min-height: 100vh;
+    height: auto;
+    padding-bottom: 40px;
+}
+
+.img-container{
+    display: flex;
+    flex-direction: row;
+    justify-content:center;
+    align-items:center;
+    text-align: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 40px;
+  
+
+}
+
+.photo-container{
+    display: flex;
+    flex-direction: row;
+    justify-content:center;
+    align-items:center;
+    text-align: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 20px;
+  
+
+}
+.veg-img{
+    position: absolute;
+    width: 250px;
+    height: 200px;
+    border-radius: 15px;
+    top: 20px;
+}
+
+.img-card{
+    width: 300px;
+    height: 350px;
+    border: none;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 15px;
+    background-color: white;
+    flex-wrap: wrap;
+    
+}
+
+.ima{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    flex-wrap: wrap;
+    gap:0;
+    margin-top:100px;
+    
+}
+
+.img-head{
+    margin:100px 0 0 0;
+    font-size: 30px;
+    padding-right: 50px;
+}
+
+.img-para{
+    font-size: 30px;
+    margin: 10px 0 0 0;
+    padding-top: 0;
+    padding-right: 40px;
+    
+}
+.img-icon{
+    color: green;
+    font-size: 50px;
+    margin-left: 145px;
+    position: absolute;
+    bottom: 20px;
+    right: 25px;
+}
+
+
+
+
+
+
+
+
+
+
